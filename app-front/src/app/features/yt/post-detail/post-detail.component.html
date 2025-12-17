@@ -1,0 +1,166 @@
+<div class="px-2 py-4">
+    <div class="row m-0">
+        <div class="col-md-8">
+            <video width="100%" controls class="rounded-4 read">
+                <source src="marcusT.mp4" type="video/mp4">
+            </video>
+            <h4 class="fw-semibold text-light">Transform extreme avec des gadgets de tiktok</h4>
+            <div class="d-flex mt-2 align-items-center gap-2">
+                <img src="20180515192358.jpg" width="34" class="rounded-circle align-self-start" alt="">
+                <div>
+                    <p class="mb-1 fw-semi-bold text-light">Ronan</p>
+                    <div class="text-secondary">664K abonnée</div>
+                </div>
+                <button class="btn btn-light rounded-pill">
+                    S'abonner
+                </button>
+
+                <div class="ms-auto btn-group">
+                    <button class="btn btn-dark d-flex align-items-center gap-2 rounded-start-pill">
+                        <icon-thumb-up-o class="ico"></icon-thumb-up-o>
+                        <div>200</div>
+                    </button>
+
+                    <div class="vr align-self-center" style="color:white; height: 27px;z-index: 1;"></div>
+
+                    <button class="btn btn-dark d-flex align-items-center gap-2 rounded-end-pill">
+                        <icon-thumb-down-o class="ico"></icon-thumb-down-o>
+                        <div></div>
+                    </button>
+                </div>
+                <button class="btn btn-dark rounded-pill gap-2 d-flex align-items-center">
+                    <icon-redo class="ico"></icon-redo>
+                    <div>Partager</div>
+                </button>
+                <button class="btn btn-dark rounded-pill d-flex align-items-center">
+                    <icon-download class="ico"></icon-download>
+                    <div>Télécharger</div>
+                </button>
+                <button class="btn btn-dark rounded-pill">
+                    <div>Clip</div>
+                </button>
+
+                <button class="btn btn-dark rounded-pill" type="button" id="moreId" data-bs-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">
+                    <icon-more-vertical class="ico"></icon-more-vertical>
+                </button>
+
+                <div class="dropdown-menu bg-dark rounded-4" aria-labelledby="moreId">
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-playlist-short class="ico"></icon-playlist-short>
+                        <div>Ajouter à la file d'attente</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-shedule class="ico"></icon-shedule>
+                        <div>Enregistrer dans "A regarder plus tard"</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-feedback class="ico"></icon-feedback>
+                        <div>Enregistrer dans un playlist</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-download class="ico"></icon-download>
+                        <div>Télécharger</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-redo class="ico"></icon-redo>
+                        <div>Partager</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-not-disturbe class="ico"></icon-not-disturbe>
+                        <div>Pas interessé</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-not-disturbe-on class="ico"></icon-not-disturbe-on>
+                        <div>Ne pas recommander la chaine</div>
+                    </div>
+                    <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+                        <icon-flag-o class="ico"></icon-flag-o>
+                        <div>Signaler</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-4 text-light rounded-3 mt-3" [ngClass]="{'bg-secondary bg-opacity-25' : isShowMore}">
+                @if(!isShowMore) {
+                <div class="fw-bold">1,9 M de vues, il y a 2 ans</div>
+                <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime ...</span>
+                <span class="btn p-0 text-light" (click)="showMore()">afficher plus</span>
+                }
+
+                @if(isShowMore) {
+                <span class="btn p-0 text-light" (click)="showMore()">afficher resumé</span>
+
+                <div>
+                    19088212 vues <span>15 nov. 2020</span>
+                </div>
+                <div>
+                    chante+musique
+                </div>
+
+                <h2 class="mt-3">Musique</h2>
+                <div class="fs-8">1 titre</div>
+                <div class="ms-5 d-flex gap-3">
+                    <button class="btn">
+                        <icon-more-vertical class="ico"></icon-more-vertical>
+                    </button>
+                    <div>
+                        <div class="fw-semibold">MarcuT</div>
+                        <div class="text-secondary">
+                            Marcus mamacita gang
+                        </div>
+                    </div>
+                </div>
+                }
+            </div>
+            <app-comment [inPostId]="postId"></app-comment>
+
+        </div>
+
+        <div class="col-md-4">
+            @if(isShowCardPlaylist) {
+            <div class="border border-secondary rounded-3 p-2 text-light bg-secondary bg-opacity-25">
+                <div class="d-flex">
+                    <div class="row">
+                        <div class="fw-semibold">Playlist jam</div>
+                        <div class="fs-8">
+                            <span class="me-2">Privéé</span>
+                            <span>Ny Mamiratra Ranaivo - 1/2</span>
+                        </div>
+                    </div>
+                    <div class="ms-auto align-self-center">
+                        <icon-close (click)="closePlaylist()" class="ico"></icon-close>
+                    </div>
+                </div>
+
+                <div class="d-flex justify-content-between p-2">
+                    <icon-chevron-right class="ico"></icon-chevron-right>
+                    <icon-more-vertical class="ico"></icon-more-vertical>
+                </div>
+
+                <!-- playlist -->
+                <div class="d-flex gap-2 bg-danger bg-opacity-25 p-2">
+                    <video width="100px" controls>
+                        <source src="marcusT.mp4" type="video/mp4">
+                    </video>
+                    <div class="row">
+                        <div class="fw-semibold">Marcus mamacita Gang</div>
+                        <div class="fs-8 align-self-end">MarcusT</div>
+                    </div>
+                </div>
+                <!-- playlist -->
+ 
+                <div class="px-2 mt-3">
+                    1 vidéo disponible a été masquée
+                </div>
+            </div>
+            }
+
+            <!-- list post -->
+            <div class="mt-4">
+                <app-post-in></app-post-in>
+            </div>
+            <!-- list post -->
+        </div>
+    </div>
+</div>

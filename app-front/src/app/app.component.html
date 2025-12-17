@@ -1,0 +1,26 @@
+@if(!isStudio) {
+    <div class="y-dark" style="height: 100%;width: 100%;position: fixed;"></div>
+    <app-header (onToggleSidebar)="toggleSidebar()" (onToggelOffcanvas)="toggleOffcanvas()"></app-header>
+    @if(isShowSidebar) {
+        <div class="sidebar position-fixed z-3">
+            <app-sidebar></app-sidebar>
+        </div>
+    }
+
+    <div class="outlet">
+        <router-outlet />
+    </div>
+} @else {
+    
+    <div class="y-dark-studio" style="height: 100%;width: 100%;position: fixed;"></div>
+    <app-header-studio (onToggleSidebar)="toggleSidebarStudio()"></app-header-studio>
+    <div class="sidebar position-fixed z-3">
+        <app-siderbar-studio [isIconMode]="isIconModeSidebar"></app-siderbar-studio>
+    </div>
+
+    <div class="outlet pt-3">
+        <router-outlet />
+    </div>
+}
+
+

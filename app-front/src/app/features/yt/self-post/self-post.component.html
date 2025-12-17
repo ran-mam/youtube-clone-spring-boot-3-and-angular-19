@@ -1,0 +1,26 @@
+<div class="bg-glass"></div>
+
+<div class="py-4 px-2">
+    <div class="px-2">
+        <button class="btn btn-dark d-flex gap-2 align-items-center" routerLink="/main/self-post/add-post">
+            <icon-plus class="ico"></icon-plus>
+            <div>Add video</div>
+        </button>
+    </div>
+    <div class="row row-cols-1 row-cols-lg-3 row-cols-md-2 row-cols-xl-4 g-3 m-0">
+        @for(post of posts;track post){
+        @defer{
+        <s-post [post]="post"></s-post>
+        }@placeholder {
+        <!-- spinner -->
+        <div class="row row-cols-1 row-cols-md-3 g-5 m-0">
+            <div class="col">
+                <div class="spinner-border text-light" role="status">
+                </div>
+            </div>
+        </div>
+        <!-- spinner -->
+        }
+        }
+    </div>
+</div>

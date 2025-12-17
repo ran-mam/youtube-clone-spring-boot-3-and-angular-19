@@ -1,0 +1,46 @@
+.form-field {
+    position: relative;
+    margin-bottom: 1rem;
+    height: 50px;
+
+    label {
+        position: absolute;
+        left: 1rem;
+        top: 1rem;
+        padding: 0 .25rem;
+        color: #d0d0d0;
+        font-size: 1rem;
+        transition: font-size .3s,top .3s,left .3s;
+    }
+
+    input {
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 100%;
+        font-size: 17px;
+        font-weight: 600;
+        border: 2px solid #b3b3b3;
+        border-radius: 10px;
+        outline: none;
+        padding: 1rem;
+        background: none;
+        z-index: 1;
+        color: #d0d0d0;
+    }
+
+    input:focus {
+        border-color: #6a2df8;
+    }
+
+    .label-focused {
+        top: -0.4rem;
+        left: .8rem;
+        font-size: 14px;
+        font-weight: 600;
+        background-color: black;
+        z-index: 2;
+    }
+}
+

@@ -1,0 +1,24 @@
+.sidebar {
+    // width: 256px;
+    width: 256px;
+}
+
+.outlet {
+    margin-left: 256px;
+    position:relative;
+}
+
+.outlet-hide-sidebar{
+    margin-left: 0;
+}
+
+.outlet-icon-mode-sidebar{
+    margin-left: 80px;
+    padding-left: 1.5rem;
+}
+
+@media only screen and (max-width: 700px) {
+    .outlet {
+        margin-left: 0;
+    }
+}

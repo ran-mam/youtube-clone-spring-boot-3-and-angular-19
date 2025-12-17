@@ -1,0 +1,24 @@
+<div class="position-fixed end-0 bottom-0 bg-light p-3 rounded-3" style="width: 400px;">
+    <h4 class="text-center">Login</h4>
+    @if(msgValid?.message) {
+    <div class="alert alert-info text-center">
+        {{msgValid.message}}
+    </div>
+    }
+    <form [formGroup]="loginForm" (ngSubmit)="submitForm()">
+        <div class="w-100 mb-4">
+            <label class="form-label">Email</label>
+            <input class="form-control" type="email" placeholder="Email" formControlName="email">
+            <span class="text-danger err-msg" *ngIf="msgValid?.email">{{msgValid.email}}</span>
+        </div>
+        <div class="w-100 mb-4">
+            <label class="form-label">Password</label>
+            <input class="form-control" type="password" placeholder="Password" formControlName="password">
+            <span class="text-danger err-msg" *ngIf="msgValid?.password">{{msgValid.password}}</span>
+        </div>
+        <a routerLink="/auth/register" class="d-block text-end">Create account</a>
+        <div class="text-center">
+            <button class="btn btn-primary w-25" type="submit">Login</button>
+        </div>
+    </form>
+</div>

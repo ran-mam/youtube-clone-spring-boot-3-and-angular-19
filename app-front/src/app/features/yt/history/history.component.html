@@ -1,0 +1,65 @@
+<div class="bg-glass"></div>
+
+<div class="px-3 py-4">
+
+    <div class="c-1">
+        @for(post of posts; track post) {
+        <div class="d-flex text-light gap-3 mt-2">
+            <video width="300px" controls class="rounded-3">
+                <source src="{{post.video}}" type="video/mp4">
+            </video>
+            <div>
+                <div class="fw-semibold">{{post.title}}</div>
+                <div class="fs-8 text-secondary">
+                    <div>
+                        {{post.userName}}
+                    </div>
+                    <div>{{post.views}} vues - il y {{post.date}}</div>
+                </div>
+            </div>
+            <div class="ms-auto align-self-start">
+                <button class="btn mx-1">
+                    <icon-close class="ico"></icon-close>
+                </button>
+                <button class="btn mx-1" type="button" id="triggerId"
+                        data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <icon-more-vertical class="ico"></icon-more-vertical>
+                </button>
+
+                <div class="dropdown-menu bg-dark p-2 rounded-4" aria-labelledby="triggerId">
+                        <a class="dropdown-item text-light" href="#">Action</a>
+                        <a class="dropdown-item text-light" href="#">Disabled action</a>
+                        <h6 class="dropdown-header">Section header</h6>
+                        <a class="dropdown-item text-light" href="#">Action</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item text-light" href="#">After divider action</a>
+                    </div>
+            </div>
+        </div>
+        }
+    </div>
+    <div class="c-2">
+        <div class="d-flex flex-column gap-4">
+            <input class="bg-transparent" type="text" placeholder="Recherecher dans l'historique You...">
+            <div class="text-light">
+                <icon-trash class="ico"></icon-trash>
+                <span class="ms-3">Effacer toute l'historique</span>
+            </div>
+            <div class="text-light">
+                <icon-trash class="ico"></icon-trash>
+                <span class="ms-3">Supendre</span>
+            </div>
+            <div class="text-light">
+                <icon-setting class="ico"></icon-setting>
+                <span class="ms-3">Gerer l'historique</span>
+            </div>
+            <div class="d-flex flex-column gap-4 ms-5">
+                <div class="text-secondary">Commentaires</div>
+                <div class="text-secondary">Posts</div>
+                <div class="text-secondary">Chat direct</div>
+            </div>
+        </div>
+    </div>
+
+
+</div>

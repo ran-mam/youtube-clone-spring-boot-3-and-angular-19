@@ -1,0 +1,61 @@
+<div class="container-fluid w-50 text-light py-4">
+    <!-- form -->
+    <form (ngSubmit)="submitPost()" #postForm="ngForm" enctype="multipart/form-data">
+        <div class="d-grid gap-4">
+            <!-- title -->
+            <div>
+                <label>Title</label>
+                <input type="text" class="form-control y-dark text-light" name="title" [(ngModel)]="post.title">
+            </div>
+            <!-- title -->
+
+            <!-- description -->
+            <div>
+                <label>Description</label>
+                <input type="text" class="form-control y-dark text-light" name="description"
+                    [(ngModel)]="post.description">
+            </div>
+            <!-- description -->
+
+            <!-- status -->
+            <div>
+                <label>status</label>
+                <select class="form-select bg-transparent" [(ngModel)]="post.postStatus" name="postStatus">
+                    <option selected>Select status</option>
+                    @for(status of postStatus; track status) {
+                        <option [value]="status.value">{{status.inner}}</option>
+                    }
+                </select>
+            </div>
+            <!-- status -->
+
+            <div class="d-flex gap-3 text-light">
+                <label for="fileVideo">Video : </label>
+                <input type="file" (change)="onFileChangeVideo($event)">
+            </div>
+
+            <div class="d-flex gap-3 text-light">
+                <label for="fileImg">Image : </label>
+                <input type="file" (change)="onFileChangeImg($event)">
+            </div>
+
+            <!-- <div class="mb-4">
+            <div class="d-flex justify-content-center mb-3">
+                <label class="file-upload-label">
+                    <span>Select a file</span>
+                    <input type="file" id="fileInput" (change)="onFileSelected(event)" hidden>
+                </label>
+            </div>
+
+            <div *ngIf="selectedFile" class="d-flex justify-content-center">
+                <img [src]="imagePreview" alt="Selected Image" class="rounded-circle" width="200px" height="200px">
+            </div>
+        </div> -->
+
+            <!-- submit -->
+            <button class="btn btn-dark w-100 mb-2" type="submit">Add</button>
+            <!-- submit -->
+        </div>
+    </form>
+    <!-- form -->
+</div>

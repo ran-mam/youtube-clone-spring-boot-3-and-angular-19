@@ -1,0 +1,43 @@
+<div class="d-flex gap-3">
+    @if(!videoLoaded[index]) {
+    <!-- spinner -->
+    <div class="spinner-border text-light mx-auto my-3" role="status">
+    </div>
+    <!-- spinner -->
+    }
+    
+    <video controls class="rounded-4 video" (loadeddata)="onVideoLoaded(index)" [hidden]="!videoLoaded[index]">
+        <source [src]="postShort.videoUrl" type="video/mp4">
+    </video>
+    <div class="d-flex flex-column gap-2 align-self-end action text-light" [hidden]="!videoLoaded[index]">
+        <div>
+            <button class="btn btn-dark rounded-circle p-2">
+                <icon-thumb-up-o class="ico"></icon-thumb-up-o>
+            </button>
+            <div class="mt-2">{{postShort.countLike}}</div>
+        </div>
+        <div>
+            <button class="btn btn-dark rounded-circle p-2">
+                <icon-thumb-down-o class="ico"></icon-thumb-down-o>
+            </button>
+            <div class="text-icon mt-2">Je n'aime plus</div>
+        </div>
+        <div>
+            <button class="btn btn-dark rounded-circle p-2">
+                <icon-thumb-up-o class="ico"></icon-thumb-up-o>
+            </button>
+            <div class="mt-2">{{postShort.countComment}}</div>
+        </div>
+        <div>
+            <button class="btn btn-dark rounded-circle p-2">
+                <icon-redo class="ico"></icon-redo>
+            </button>
+            <div class="mt-2">Partager</div>
+        </div>
+        <div>
+            <button class="btn btn-dark rounded-circle p-2">
+                <icon-more-vertical class="ico"></icon-more-vertical>
+            </button>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,40 @@
+.c-1 {
+    max-width: 60%;
+}
+
+.c-2 {
+    position: fixed;
+    top: 20%;
+    right: 10%;
+}
+
+.bg-glass {
+    background-color: #0F0F0Fea;
+    // background: red;
+    height: 4rem;
+    backdrop-filter: blur(25px);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+@media screen and (max-width : 1060px) {
+    .c-1 {
+        max-width: 80% !important;
+    }
+
+    .c-2 {
+        margin-top: 2rem;
+        position: inherit;
+    }
+}
+
+@media screen and (max-width : 800px) {
+    video {
+        width: 200px;
+    }
+    .c-1 {
+        max-width: 100% !important;
+    }
+}

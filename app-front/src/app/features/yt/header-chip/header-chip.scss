@@ -1,0 +1,35 @@
+.container-chip {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+    .menu {
+        /* Hide scrollbar */
+        white-space: nowrap;
+        /* Set a fixed width for the menu */
+    }
+
+    .scroll-e {
+        right: .5rem;
+    }
+
+    .scroll-s {
+        left: .5rem;
+        display: none;
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .menu {
+        overflow-x: auto;
+        scrollbar-width: none;
+    }
+
+    .scroll-e {
+        display: none;
+    }
+
+    .scroll-s{
+        display: none;
+    }
+}

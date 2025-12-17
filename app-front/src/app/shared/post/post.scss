@@ -1,0 +1,28 @@
+.card {
+    cursor: pointer;
+
+    // .description {
+    //     height: 4rem;
+    //     overflow: hidden;
+    //     text-overflow: ellipsis;
+    //     white-space: normal;
+    // }
+
+    .main-img-post {
+        height: 200px;
+        overflow: hidden;
+    }
+
+    .overlay {
+        overflow: hidden;
+        height: 225px;
+
+        .video {
+            width: 100%;
+            height: auto;
+            image-resolution: initial;
+        }
+    }
+}
+
+@media screen and (max-width:768px) {}

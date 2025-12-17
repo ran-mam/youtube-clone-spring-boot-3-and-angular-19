@@ -1,0 +1,59 @@
+// /* You can add global styles to this file, and also import other style files */
+// @import "bootstrap/dist/css/bootstrap.min.css";
+// @import "@fortawesome/fontawesome-free/css/all.min.css";
+// @import '@ctrl/ngx-emoji-mart/picker';
+
+body {
+  overflow-x: hidden;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+  font-size: 14px;
+}
+
+.y-dark {
+  background: #0F0F0F !important;
+}
+
+.y-dark-studio {
+  background: #282828 !important;
+}
+
+.yc-dark {
+
+}
+
+
+.btn:active {
+  border-color: transparent !important;
+}
+
+.btn:focus {
+  border-color: transparent !important;
+}
+
+.fw-500 {
+  font-weight: 500;
+}
+
+.ico {
+  fill: var(--bs-light);
+}
+
+.fs-8 {
+    font-size: .9rem;
+}
+
+.y-dark {
+
+}
+
+.y-gray {
+  background: var(--bs-dark);
+}
+

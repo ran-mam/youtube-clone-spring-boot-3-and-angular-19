@@ -1,0 +1,21 @@
+.bg-glass {
+    background-color: #0F0F0Fea;
+    // background: red;
+    height: 8rem;
+    backdrop-filter: blur(25px);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+
+.main-chip {
+    position: sticky;
+    /*transform: translateY(-10px);*/
+    top: 5.1rem;
+    z-index: 1;
+    /*background-color: #0F0F0Fea;*/
+    /*padding: 1.5rem 2rem 1rem 2rem;*/
+    /*backdrop-filter: blur(25px);*/
+    width: 100%;
+}

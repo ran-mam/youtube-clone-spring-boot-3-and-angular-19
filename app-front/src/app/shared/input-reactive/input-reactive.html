@@ -1,0 +1,6 @@
+ <div class="form-field">
+    <label [ngStyle]="labelFocused ? { color: '#6a2df8' } : { color: '#b3b3b3' }"
+      [ngClass]="focused ? 'label-focused' : ''">{{ label }}</label>
+      <input [name]="name" [type]="type" (focus)="focused = true; labelFocused = true" (blur)="onBlur($event)" 
+      [formControlName]="fcn"/>
+  </div>

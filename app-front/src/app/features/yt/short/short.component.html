@@ -1,0 +1,20 @@
+<div class="bg-glass"></div>
+<div class="py-4 container">
+    <div class="d-flex justify-content-center main-app-short">
+        <div #containerElement class="d-grid gap-5">
+            @for(postShort of postShorts ; track postShort; let i=$index) {
+                <s-short-post class="targetElement" [postShort]="postShort" [index]="i" [videoLoaded]="videoLoaded"
+                    (OnVideoLoad)="onVideoLoad(i)">
+                </s-short-post>
+            }
+        </div>
+    </div>
+</div>
+<div class="arrow position-fixed top-50 d-grid gap-3">
+    <button class="btn btn-dark rounded-circle" (click)="scrollToElement()">
+        <icon-arrow-up-big class="ico"></icon-arrow-up-big>
+    </button>
+    <button class="btn btn-dark rounded-circle">
+        <icon-arrow-down-big class="ico"></icon-arrow-down-big>
+    </button>
+</div>

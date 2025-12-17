@@ -1,0 +1,57 @@
+@for(post of posts; track post) {
+<div class="d-flex text-light mt-2 gap-2">
+    <div class="video d-flex gap-2" [routerLink]="'/main/post/'+post.id">
+        <video width="200px" class="rounded-">
+            <source src="{{post.video}}" type="video/mp4">
+        </video>
+        <div>
+            <div class="fw-500">{{post.title}}</div>
+            <div class="fs-8 text-secondary">
+                <div>
+                    {{post.userName}}
+                </div>
+                <div>{{post.countView}} vues - il y {{post.date}}</div>
+            </div>
+        </div>
+    </div>
+    <button class="btn align-self-start" type="button" id="moreId" data-bs-toggle="dropdown" aria-haspopup="true"
+        aria-expanded="false">
+        <icon-more-vertical class="ico"></icon-more-vertical>
+    </button>
+
+    <div class="dropdown-menu bg-dark rounded-4" aria-labelledby="moreId">
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-playlist-short class="ico"></icon-playlist-short>
+            <div>Ajouter à la file d'attente</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-shedule class="ico"></icon-shedule>
+            <div>Enregistrer dans "A regarder plus tard"</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-feedback class="ico"></icon-feedback>
+            <div>Enregistrer dans un playlist</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-download class="ico"></icon-download>
+            <div>Télécharger</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-redo class="ico"></icon-redo>
+            <div>Partager</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-not-disturbe class="ico"></icon-not-disturbe>
+            <div>Pas interessé</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-not-disturbe-on class="ico"></icon-not-disturbe-on>
+            <div>Ne pas recommander la chaine</div>
+        </div>
+        <div class="dropdown-item d-flex align-items-center text-light py-2 px-4 gap-2">
+            <icon-flag-o class="ico"></icon-flag-o>
+            <div>Signaler</div>
+        </div>
+    </div>
+</div>
+}

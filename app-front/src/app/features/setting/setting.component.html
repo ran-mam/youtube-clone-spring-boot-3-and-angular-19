@@ -1,0 +1,17 @@
+<div class="px-4 text-light">
+    <div class="row">
+        <div class="col-md-3 py-4">
+            <h4 class="fw-semibold text-secondary px-3">Paramètres</h4>
+            <ul class="nav flex-column">
+                @for(menu of menus; track menu) {
+                <li class="nav-item">
+                    <a class="nav-link text-light rounded-4" [routerLink]="menu.link">{{menu.text}}</a>
+                </li>
+                }
+            </ul>
+        </div>
+        <div class="col-md-9">
+            <router-outlet></router-outlet>
+        </div>
+    </div>
+</div>

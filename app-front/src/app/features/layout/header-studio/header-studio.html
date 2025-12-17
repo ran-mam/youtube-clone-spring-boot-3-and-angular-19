@@ -1,0 +1,73 @@
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg px-2 py-3 position-sticky top-0 z-2" aria-label="Offcanvas navbar large">
+    <div class="container-fluid">
+        <div class="gap-3 d-flex align-items-center">
+
+            <button class="btn rounded-circle p-1" (click)="toggleSidebar()">
+                <icon-menu class="ico"></icon-menu>
+            </button>
+
+            <!-- logo -->
+            <img height="24" alt="" class="d-block"
+                src="https://www.gstatic.com/youtube/img/creator/yt_studio_logo_v2_darkmode.svg">
+            <!-- logo -->
+        </div>
+
+        <div class="main-search d-flex gap-3 mx-auto">
+            <div class="input-group search y-dark border border-dark overflow-hidden">
+                <!-- search -->
+                <button type="submit" class="btn px-4 text-light btn-s bg-opacity-75">
+                    <icon-search class="ico"></icon-search>
+                </button>
+                <input type="text" class="form-control bg-transparent i-search text-light" id="email"
+                    placeholder="Enter email" name="email">
+                <!-- search -->
+            </div>
+        </div>
+
+        <!-- toggler -->
+        <button (click)="toggleOffcanvas()" class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar2" aria-controls="offcanvasNavbar2" aria-label="Toggle navigation">
+            <icon-menu class="ico"></icon-menu>
+        </button>
+        <!-- toggler -->
+
+        <!-- offcanvas -->
+        <div class="offcanvas offcanvas-end text-light y-dark flex-grow-0 w-100" tabindex="-1" id="offcanvasNavbar2"
+            aria-labelledby="offcanvasNavbar2Label">
+            <div class="offcanvas-header">
+                <!-- title -->
+                <h5 class="offcanvas-title" id="offcanvasNavbar2Label">Menu</h5>
+                <!-- title -->
+
+                <!-- close offcanvas -->
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+                <!-- close offcanvas -->
+            </div>
+            <div class="offcanvas-body">
+                <!-- menu link -->
+                <div class="navbar-nav justify-content-end flex-grow-1">
+                    <button class="btn p-1 rounded-circle" routerLink="studio/dashboard">
+                        <icon-help-circle class="ico"></icon-help-circle>
+                    </button>
+
+                    <button class="btn p-1 rounded-circle">
+                        <icon-bell class="ico"></icon-bell>
+                    </button>
+
+                    <button class="mx-2 btn border border-secondary rounded-pill d-flex gap-2 align-items-center">
+                        <icon-camera-video class="ico"></icon-camera-video>
+                        <label class="text-light">Créer</label>
+                    </button>
+                    <div class="nav-item align-self-center ms-2">
+                        <img src="avatar.jpg" width="34" class="rounded-circle" alt="">
+                    </div>
+                </div>
+                <!-- menu link -->
+            </div>
+        </div>
+        <!-- offcanvas -->
+    </div>
+</nav>
+<!-- navbar -->

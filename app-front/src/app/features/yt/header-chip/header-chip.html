@@ -1,0 +1,39 @@
+<div class="container-chip">
+    <button #scrollLeft class="scroll-s y-dark border-0 rounded-circle p-2 position-absolute"
+    (mousedown)="startScrollLeft('left')" 
+          (mouseup)="stopScrollLeft()" 
+          (mouseleave)="stopScrollLeft()">
+        <icon-chevron-left class="ico"></icon-chevron-left>
+    </button>
+    <div #menu class="menu d-flex overflow-hidden w-100 gap-3" (wheel)="onWheelMenu($event)">
+    <!-- <div #menu class="menu d-flex overflow-hidden w-100 gap-3"> -->
+        <button class="btn btn-light rounded-3 py-1 px-3">Tous</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 1</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 2</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 3</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 4</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 5</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 6</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 7</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 8</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 9</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 10</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 11</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 12</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 13</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 14</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 15</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 16</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 17</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 18</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 19</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 20</button>
+        <button class="btn btn-dark rounded-3 py-1 px-3">Item 21</button>
+    </div>
+    <button #scrollRight class="scroll-e y-dark border-0 rounded-circle p-2 position-absolute"
+    (mousedown)="startScrollRight('right')" 
+          (mouseup)="stopScrollRight()" 
+          (mouseleave)="stopScrollRight()">
+        <icon-chevron-right class="ico"></icon-chevron-right>
+    </button>
+</div>

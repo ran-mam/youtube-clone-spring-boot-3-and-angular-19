@@ -1,0 +1,42 @@
+nav {
+    box-shadow: 0 1px 4px 1px rgba(0,0,0,0.2);
+
+    .main-search {
+        width: 40%;
+
+        .search {
+            border-radius: 25px;
+
+            .i-search {
+                border: none;
+                padding: 5px 1.5rem;
+            }
+
+            .i-search::placeholder {
+                color: var(--bs-secondary);
+            }
+
+            .i-search:focus {
+                box-shadow: none;
+            }
+        }
+    }
+
+    .ico {
+        fill: var(--bs-light);
+    }
+}
+
+@media screen and (max-width: 992px) {
+    .offcanvas {
+        .navbar-nav {
+            width: max-content;
+        }
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .main-search {
+        width: 60% !important;
+    }
+}

@@ -1,0 +1,208 @@
+<!-- <main class="py-3 y-dark"> -->
+<main #main class="py-3">
+    <nav class="nav flex-column">
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="home"
+            routerLinkActive="active-link">
+            <icon-home class="ico"></icon-home>
+            <div>Acceuil</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="short" routerLinkActive="active-link">
+            <icon-short class="ico"></icon-short>
+            <div>Shorts</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="abonnements"
+            routerLinkActive="active-link">
+            <icon-abonnements class="ico"></icon-abonnements>
+            <div>Abonnements</div>
+            <div class="align-self-center ms-auto new"></div>
+        </a>
+    </nav>
+
+    <div class="d-flex justify-content-center">
+        <hr class="line">
+    </div>
+
+
+    <nav class="nav flex-column">
+        <button class="cat d-flex gap-2 align-items-center rounded-pill btn" routerLink="self"
+            routerLinkActive="active-link">
+            <div class="fs-5 text-light p-0">Vous</div>
+            <icon-chevron-right class="ico"></icon-chevron-right>
+        </button>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="history"
+            routerLinkActive="active-link">
+            <icon-history class="ico"></icon-history>
+            <div>Historique</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="playlist"
+            routerLinkActive="active-link">
+            <icon-playlist class="ico"></icon-playlist>
+            <div>Playlist</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="self-post"
+            routerLinkActive="active-link">
+            <icon-video-square class="ico"></icon-video-square>
+            <div>Vos vidéos</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="main" routerLinkActive="active-link">
+            <icon-shedule class="ico"></icon-shedule>
+            <div>A regarder plus tard</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="video-like"
+            routerLinkActive="active-link">
+            <icon-thumb-up-o class="ico"></icon-thumb-up-o>
+            <div>Vidéo "J'aime"</div>
+        </a>
+    </nav>
+
+    <div class="d-flex justify-content-center">
+        <hr class="line">
+    </div>
+
+
+    <!-- abonnements -->
+    <nav class="nav flex-column">
+        <div class="cat text-light">Abonnements</div>
+
+        <a class="nav-link" routerLink="" routerLinkActive="active-link">
+            <app-abonnement></app-abonnement>
+        </a>
+        <a class="nav-link" routerLink="">
+            <app-abonnement></app-abonnement>
+        </a>
+        <a class="nav-link d-flex" routerLink="">
+            <app-abonnement></app-abonnement>
+            <div class="align-self-center ms-auto new"></div>
+        </a>
+        @if(!ishowMoreAbonnement) {
+        <div class="cat d-flex gap-2 align-items-center rounded-pill btn" (click)="showMore()">
+            <div class="btn text-light p-0">Plus</div>
+            @if(ishowMoreAbonnement) {
+            <icon-chevron-top class="ico"></icon-chevron-top>
+            }@else {
+            <icon-chevron-bottom class="ico"></icon-chevron-bottom>
+            }
+        </div>
+        }
+
+        <!-- accordion show more abonnement -->
+        @if(ishowMoreAbonnement) {
+        <div>
+            <a class="nav-link" routerLink="">
+                <app-abonnement></app-abonnement>
+            </a>
+            <a class="nav-link d-flex" routerLink="">
+                <app-abonnement></app-abonnement>
+                <div class="align-self-center ms-auto new"></div>
+            </a>
+            <!-- link all abonnements -->
+            <a class="nav-link d-flex gap-4 align-items-center" routerLink="all-abonnements"
+                routerLinkActive="active-link">
+                <icon-list class="ico"></icon-list>
+                <div>Tous les abonnemnts</div>
+            </a>
+            <!-- link all abonnements -->
+
+        </div>
+        }
+        <!-- accordion show more abonnement -->
+
+        @if(ishowMoreAbonnement) {
+        <div class="cat d-flex gap-2 align-items-center rounded-pill btn" (click)="showMore()">
+            <div class="btn text-light p-0">Plus</div>
+            @if(ishowMoreAbonnement) {
+            <icon-chevron-top class="ico"></icon-chevron-top>
+            }@else {
+            <icon-chevron-bottom class="ico"></icon-chevron-bottom>
+            }
+        </div>
+        }
+
+    </nav>
+    <!-- abonnements -->
+
+    <div class="d-flex justify-content-center">
+        <hr class="line">
+    </div>
+
+    <!-- Explorer -->
+    <nav class="nav flex-column">
+        <div class="cat text-light">Explorez</div>
+
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-fire class="ico"></icon-fire>
+            <div>Tendances</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-music class="ico"></icon-music>
+            <div>Musique</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-live class="ico"></icon-live>
+            <div>Direct</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-game-video class="ico"></icon-game-video>
+            <div>Jeux vidéo</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-actuality class="ico"></icon-actuality>
+            <div>Actualités</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-cup class="ico"></icon-cup>
+            <div>Sport</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-knowledge-culture class="ico"></icon-knowledge-culture>
+            <div>Savoirs & Cultures</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-mode-beauty class="ico"></icon-mode-beauty>
+            <div>Mode et beauté</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-abonnements class="ico"></icon-abonnements>
+            <div>Abonnements</div>
+        </a>
+    </nav>
+    <!-- Explorer -->
+    <div class="d-flex justify-content-center">
+        <hr class="line">
+    </div>
+    <!-- other -->
+    <nav class="nav flex-column">
+        <div class="cat text-light">Autres contenus Youtube</div>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-youtube-studio class="ico"></icon-youtube-studio>
+            <div>Youtube Studio</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-youtube-d class="ico"></icon-youtube-d>
+            <div>Youtube Kids</div>
+        </a>
+    </nav>
+    <!-- other -->
+    <div class="d-flex justify-content-center">
+        <hr class="line">
+    </div>
+
+    <nav class="nav flex-column">
+        <a class="nav-link d-flex gap-4 align-items-center" routerLinkActive="active-link" routerLink="setting">
+            <icon-setting class="ico"></icon-setting>
+            <div>Paramètre</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-flag-o class="ico"></icon-flag-o>
+            <div>Historique des signaux</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-help-circle class="ico"></icon-help-circle>
+            <div>Aide</div>
+        </a>
+        <a class="nav-link d-flex gap-4 align-items-center" routerLink="">
+            <icon-comment-alert class="ico"></icon-comment-alert>
+            <div>Envoyer des commentaires</div>
+        </a>
+    </nav>
+</main>

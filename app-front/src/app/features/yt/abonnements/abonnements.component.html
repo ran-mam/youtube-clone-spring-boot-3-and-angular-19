@@ -1,0 +1,9 @@
+<div class="bg-glass"></div>
+<div class="px-2 py-4">
+    <h5 class="fw-bold text-light">Les plus récent</h5>
+    <div class="row row-cols-1 row-cols-md-3 g-3 m-0">
+        @for(abonnement of abonnements; track abonnement) {
+        <s-post [post]="abonnement"></s-post>
+        }
+    </div>
+</div>

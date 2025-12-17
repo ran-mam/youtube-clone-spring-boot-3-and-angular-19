@@ -1,0 +1,87 @@
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg px-2 position-sticky top-0 z-2" aria-label="Offcanvas navbar large">
+    <div class="container-fluid">
+        <div class="gap-3 d-flex align-items-center">
+
+            <button class="btn rounded-circle p-1" (click)="toggleSidebar()">
+                <icon-menu class="ico"></icon-menu>
+            </button>
+
+            <!-- logo -->
+            <button class="btn">
+                <icon-youtube class="ico" routerLink="home"></icon-youtube>
+            </button>
+            <!-- logo -->
+        </div>
+
+        <div class="main-search d-flex gap-3 mx-auto">
+            <div class="input-group search border border-dark overflow-hidden">
+                <!-- search -->
+                <input type="email" class="form-control bg-transparent i-search text-light" id="email"
+                    placeholder="Enter email" name="email">
+                <button type="submit" class="btn btn-dark px-4 text-light btn-s bg-opacity-75">
+                    <icon-search class="ico"></icon-search>
+                </button>
+                <!-- search -->
+            </div>
+
+            <button class="btn btn-dark rounded-circle py-1 px-2">
+                <icon-microphone class="ico"></icon-microphone>
+            </button>
+        </div>
+
+        <!-- toggler -->
+        <button (click)="toggleOffcanvas()" class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar2" aria-controls="offcanvasNavbar2" aria-label="Toggle navigation">
+            <icon-menu class="ico"></icon-menu>
+        </button>
+        <!-- toggler -->
+
+        <!-- offcanvas -->
+        <div class="offcanvas offcanvas-end text-light y-dark flex-grow-0 w-100" tabindex="-1" id="offcanvasNavbar2"
+            aria-labelledby="offcanvasNavbar2Label">
+            <div class="offcanvas-header">
+                <!-- title -->
+                <h5 class="offcanvas-title" id="offcanvasNavbar2Label">Menu</h5>
+                <!-- title -->
+
+                <!-- close offcanvas -->
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+                <!-- close offcanvas -->
+            </div>
+            <div class="offcanvas-body">
+                <!-- menu link -->
+                <ul class="navbar-nav justify-content-end flex-grow-1">
+                    <button class="btn btn-dark d-flex align-items-center rounded-pill gap-2" routerLink="studio/dashboard">
+                        <icon-plus class="ico"></icon-plus>
+                        <div>Créer</div>
+                    </button>
+
+                    <button class="btn">
+                        <icon-bell class="ico"></icon-bell>
+                    </button>
+                    @if(!isLogged()) {
+                    <!-- <li class="nav-item">
+                        <a class="nav-link text-light" routerLink="/public/register">Register</a>
+                    </li> -->
+                    <li class="nav-item">
+                        <a class="nav-link text-light" routerLink="/auth/login">Connectez-vous</a>
+                    </li>
+                    } @else {
+                    <li class="nav-item">
+                        <a class="nav-link text-light" routerLink="/main/list-product">Home <span
+                                class="sr-only">(current)</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="nav-link text-light" (click)="logout()">Logout</button>
+                    </li>
+                    }
+                </ul>
+                <!-- menu link -->
+            </div>
+        </div>
+        <!-- offcanvas -->
+    </div>
+</nav>
+<!-- navbar -->

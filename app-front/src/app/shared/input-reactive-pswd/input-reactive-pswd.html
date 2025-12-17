@@ -1,0 +1,7 @@
+<div class="form-field">
+    <label [ngStyle]="labelFocused ? {'color' : '#6a2df8'} : {'color' : '#b3b3b3'}"
+        [ngClass]="focused ? 'label-focused' : ''">{{label}}</label>
+    <input #valuePswd [type]="isShowPswd ? 'text' : 'password'" (focus)="focused = true;labelFocused = true"
+        (blur)="onBlur($event)" [formControlName]="fcn">
+    <i *ngIf="valuePswd.value" [ngClass]="isShowPswd ?'fa fa-eye' : 'fa fa-eye-off'" (click)="togglePswd()"></i>
+</div>

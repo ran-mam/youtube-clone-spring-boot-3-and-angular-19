@@ -1,0 +1,58 @@
+<main #main class="py-3 d-flex flex-column">
+    <nav class="nav flex-column">
+        <div [ngClass]="{'text-center d-flex flex-column' : !isIconMode}" class="align-self-center py-2">
+            <img src="avatar.jpg" class="rounded-circle" [width]="!isIconMode ? 120: 34">
+            <div class="text-light mt-3" *ngIf="!isIconMode">
+                Votre chaine
+            </div>
+            <small class="text-secondary" *ngIf="!isIconMode">Ny Mamiratra Ranaivo</small>
+        </div>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link"
+            routerLink="studio/dashboard" routerLinkActive="active-link">
+            <icon-dashboard class="ico"></icon-dashboard>
+            <div *ngIf="!isIconMode">Tableau de bord</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="short" routerLinkActive="active-link">
+            <icon-content class="ico"></icon-content>
+            <div *ngIf="!isIconMode">Contenus</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-data-analytic class="ico"></icon-data-analytic>
+            <div *ngIf="!isIconMode">Données analytics</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-person-group class="ico"></icon-person-group>
+            <div *ngIf="!isIconMode">Communauté</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-subtitles class="ico"></icon-subtitles>
+            <div *ngIf="!isIconMode">Sous-titres</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-c-circle-o class="ico"></icon-c-circle-o>
+            <div *ngIf="!isIconMode">Droits d'auteurs</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="studio/revenus" routerLinkActive="active-link">
+            <icon-dollar class="ico"></icon-dollar>
+            <div *ngIf="!isIconMode">Revenus</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-magic class="ico"></icon-magic>
+            <div *ngIf="!isIconMode">Personnalisation</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-library-audio class="ico"></icon-library-audio>
+            <div *ngIf="!isIconMode">Bibliothèque</div>
+        </a>
+    </nav>
+    <div class="mt-auto mb-2">
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-setting class="ico"></icon-setting>
+            <div *ngIf="!isIconMode">Paramètre</div>
+        </a>
+        <a [ngClass]="{'d-flex gap-4 align-items-center' : !isIconMode}" class="nav-link" routerLink="abonnements" routerLinkActive="active-link">
+            <icon-comment-alert class="ico"></icon-comment-alert>
+            <div *ngIf="!isIconMode">Your comments</div>
+        </a>
+    </div>
+</main>

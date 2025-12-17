@@ -1,0 +1,14 @@
+<div class="bg-glass"></div>
+<div class="main-chip px-3">
+    <app-header-chip></app-header-chip>
+</div>
+
+<div class="pt-4 px-2 ">
+    <div class="row row-cols-1 row-cols-md-3 g-3 m-0">
+        @for(post of posts; track post) {
+        <s-post [post]="post"></s-post>
+        }
+    </div>
+    <s-pagination-show-more></s-pagination-show-more>
+
+</div>

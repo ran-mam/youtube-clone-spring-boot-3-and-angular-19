@@ -1,0 +1,60 @@
+main {
+    height: calc(100vh - 3.6rem);
+    overflow: hidden;
+
+    .cat {
+        padding: .6rem .8rem;
+        margin-left: .7rem;
+        margin-right: .7rem;
+    }
+
+    .line {
+        width: 90%;
+        color: var(--bs-light);
+    }
+
+    .nav-link {
+        color: var(--bs-light);
+        padding: .6rem .8rem;
+        margin-left: .7rem;
+        margin-right: .7rem;
+        border-radius: 15px;
+
+        .new {
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background-color: var(--bs-primary);
+            transform: translateX(-19px);
+        }
+    }
+
+    .nav-link:hover {
+        background: #2f2f2f;
+    }
+
+    .ico {
+        fill: var(--bs-light);
+    }
+}
+
+main::-webkit-scrollbar {
+    width: .5rem;
+}
+
+main::-webkit-scrollbar-track {
+    background: #191919;
+}
+
+main::-webkit-scrollbar-thumb {
+    background: var(--bs-secondary);
+    border-radius: 15px;
+}
+
+main:hover {
+    overflow: auto;
+}
+
+.active-link {
+    background: #2f2f2f;
+}
